@@ -17,10 +17,10 @@ footer{margin-top:40px;color:#6A7088;font-size:14px}
 </style></head>
 <body><main>
 <header><b>Gitpit</b><span>Speak English with short clips</span></header>
-<nav><a href="/">Home</a><a href="/privacy">Privacy</a><a href="/delete-account">Delete account</a></nav>
+<nav><a href="/">Home</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/delete-account">Delete account</a></nav>
 
 <h1>Privacy Policy</h1>
-<p class="muted">Last updated: 3 December 2026</p>
+<p class="muted">Last updated: 20 December 2026</p>
 <p>Gitpit ("we", "the app") helps you practise speaking English with short video clips. This page says what we collect, why, where it goes, and how to delete it. We keep it short on purpose.</p>
 
 <h2>Who we are</h2>
@@ -35,8 +35,13 @@ footer{margin-top:40px;color:#6A7088;font-size:14px}
 <tr><td>An account ID</td><td>a random ID made when you first open the app (no sign-up needed)</td><td>to keep your progress</td></tr>
 <tr><td>Your Google email and name, <b>only if you choose "Continue with Google"</b></td><td>you@gmail.com</td><td>to restore your progress on a new phone</td></tr>
 <tr><td>Learning progress</td><td>your level, saved words, clips watched, practice answers, how many seconds you spoke</td><td>to pick the right clips and show your progress</td></tr>
-<tr><td>Profile choices</td><td>your display name, daily goal, reminder time, how strict speaking checks are, when you took the level check, which Bolu picture you picked</td><td>to show your profile</td></tr>
+<tr><td>Your answers when you start</td><td>your age range, name, @username, what you do (student, working…), your goals and interests, how much Hinglish help you want, your daily time, reminder time and time zone, and how you found Gitpit</td><td>to set your level, pick your clips and send reminders at the right time</td></tr>
+<tr><td>Answers you can skip, <b>only if you give them</b></td><td>gender, home language, city, WhatsApp number</td><td>to choose clips and examples that suit you. We send nothing on WhatsApp yet; when we start, we'll message you only if you ticked the separate WhatsApp box, and you can stop it anytime</td></tr>
+<tr><td>Your agreement</td><td>which version of our "What we keep and why" notice you agreed to, and when</td><td>to show we asked before keeping your answers</td></tr>
+<tr><td>Profile and settings</td><td>your display name, daily goal, streak and freezes, reminder time, how strict speaking checks are, when you took the level check, which Bolu picture you picked</td><td>to show your profile and keep your settings</td></tr>
+<tr><td>A notification token, <b>only if you allow notifications</b></td><td>a code that lets us send a notification to this phone</td><td>to tell you when a new level is out, or remind you to practise</td></tr>
 <tr><td>Usage events</td><td>"practice opened", "clip reported" (no names, no emails, no recordings)</td><td>to see which features help and fix what doesn't</td></tr>
+<tr><td>Anonymous step counts, before you agree to anything</td><td>"step 2 opened", "step 2 skipped", seconds on the step, with a random install ID only: none of your answers, no account ID, nothing if you say you're under 18</td><td>to see where new learners give up, so we can fix that screen</td></tr>
 <tr><td>Crash reports and performance data</td><td>app version, phone model, the error, how long a screen took to load</td><td>to fix crashes and slow screens</td></tr>
 </table></div>
 
@@ -50,10 +55,10 @@ footer{margin-top:40px;color:#6A7088;font-size:14px}
 </ul>
 
 <h2>What we don't collect</h2>
-<p>No contacts, no location, no files, no phone number, no advertising ID. Gitpit shows no ads of its own.</p>
+<p>No contacts, no GPS location, no files, no advertising ID. We never read your phone number from your phone: the only number we keep is the WhatsApp number you type in yourself, if you choose to. Gitpit shows no ads of its own.</p>
 
 <h2>Our content team</h2>
-<p>This is only about people we invite to edit Gitpit's lessons (Gitpit Studio), not learners. For them we keep their email address and role, to decide who may sign in to Studio, and a log of the changes they make to clips and lessons (what changed, when, and by which email), so mistakes can be traced and undone. Only Studio admins can see these. We remove a person's email from the team list when they leave the team. The change log is kept as long as the content it describes.</p>
+<p>This is only about people we invite to edit Gitpit's lessons (Gitpit Studio), not learners. For them we keep their email address and role, to decide who may sign in to Studio, and a log of the changes they make to clips and lessons (what changed, when, and by which email), so mistakes can be traced and undone. Sign-in codes are emailed through Resend. Messages they write to Studio's AI helper are processed by Google Gemini to answer them. Only Studio admins can see these. We remove a person's email from the team list when they leave the team. The change log is kept as long as the content it describes.</p>
 
 <h2>YouTube</h2>
 <p>Gitpit plays clips with the official YouTube player (YouTube API Services). When a clip plays, YouTube and Google receive the information their player collects, under their own policies: the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. YouTube may show its own ads before a video; we don't control them. You can manage what Google collects at <a href="https://security.google.com/settings/security/permissions">security.google.com</a>.</p>
@@ -65,13 +70,15 @@ footer{margin-top:40px;color:#6A7088;font-size:14px}
 <tr><td>Supabase</td><td>our database and sign-in (your account and progress)</td><td>Mumbai, India</td></tr>
 <tr><td>PostHog</td><td>usage events</td><td>United States</td></tr>
 <tr><td>Sentry</td><td>crash reports (only if enabled)</td><td>United States</td></tr>
-<tr><td>Google</td><td>"Continue with Google" (if you use it); the YouTube player</td><td>worldwide</td></tr>
+<tr><td>Expo (with Google's Firebase Cloud Messaging)</td><td>delivering notifications, if you allow them</td><td>United States</td></tr>
+<tr><td>Google</td><td>"Continue with Google" (if you use it); the YouTube player; Gemini AI for the content team's tools (no learner data)</td><td>worldwide</td></tr>
+<tr><td>Resend</td><td>sign-in emails for the content team (no learner data)</td><td>United States</td></tr>
 </table></div>
 
 <h2>How long we keep it</h2>
 <ul>
 <li>As long as you have an account.</li>
-<li>When you delete your account, your account and all your progress are deleted from our database at once. Usage events and crash reports carry no name or email and are removed by those services within 90 days.</li>
+<li>When you delete your account, your account, your answers (WhatsApp number included) and all your progress are deleted from our database at once. Usage events and crash reports carry no name or email and are removed by those services within 90 days.</li>
 </ul>
 
 <h2>Delete your account</h2>
@@ -81,7 +88,7 @@ footer{margin-top:40px;color:#6A7088;font-size:14px}
 </ul>
 
 <h2>Your rights (India's DPDP Act, 2023)</h2>
-<p>You can ask to see, correct or delete your data, withdraw consent, or complain to our grievance officer at <a href="mailto:gitpit.ops@gmail.com">gitpit.ops@gmail.com</a>. If you're not happy with our answer, you can complain to the Data Protection Board of India.</p>
+<p>You can ask to see, correct or delete your data, withdraw consent (for WhatsApp messages too), or complain to our grievance officer at <a href="mailto:gitpit.ops@gmail.com">gitpit.ops@gmail.com</a>. If you're not happy with our answer, you can complain to the Data Protection Board of India.</p>
 
 <h2>Security</h2>
 <p>Data travels encrypted (HTTPS). Each person can read only their own progress; this is enforced on our server, not just in the app. No system is perfect: if we learn of a breach that affects you, we'll tell you and the Data Protection Board as the law requires.</p>
